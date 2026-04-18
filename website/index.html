@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NepalWander | Discover the Himalayas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ===== HEADER & PERSISTENT NAV ===== -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">Nepal<span>Wander</span></a>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== BANNER IMAGE SLIDER ===== -->
+  <div class="banner" role="banner" aria-label="Featured destinations slideshow">
+
+    <div class="slide active">
+      <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1400&q=80');" role="img" aria-label="Himalayan mountain range at sunrise"></div>
+      <div class="slide-content">
+        <h1>Where Earth Meets the Sky</h1>
+        <p>Home to eight of the world's ten highest peaks — Nepal awaits your adventure.</p>
+        <a href="destinations.html" class="btn">Explore Destinations</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1400&q=80');" role="img" aria-label="Ancient temples in Kathmandu"></div>
+      <div class="slide-content">
+        <h1>Ancient Temples &amp; Living Culture</h1>
+        <p>Centuries of tradition, art, and spirituality waiting to be explored in every valley.</p>
+        <a href="about.html" class="btn">Our Story</a>
+      </div>
+    </div>
+
+    <div class="slide">
+      <div class="slide-bg" style="background-image: url('https://images.unsplash.com/photo-1469521669194-babb45599def?w=1400&q=80');" role="img" aria-label="Trekking path through lush hills"></div>
+      <div class="slide-content">
+        <h1>Trek the Trails of a Lifetime</h1>
+        <p>From Annapurna to Everest Base Camp — legendary treks for every level of adventurer.</p>
+        <a href="gallery.html" class="btn">View Gallery</a>
+      </div>
+    </div>
+
+    <button class="slider-arrow slider-prev" aria-label="Previous slide">&#8249;</button>
+    <button class="slider-arrow slider-next" aria-label="Next slide">&#8250;</button>
+    <div class="slider-dots">
+      <button class="dot active" aria-label="Slide 1"></button>
+      <button class="dot" aria-label="Slide 2"></button>
+      <button class="dot" aria-label="Slide 3"></button>
+    </div>
+  </div>
+
+  <!-- ===== WELCOME SECTION ===== -->
+  <section id="welcome">
+    <div class="wrapper">
+      <span class="page-label">Welcome</span>
+      <h2>Discover Nepal with NepalWander</h2>
+      <div class="two-col">
+        <div>
+          <p>Nepal is a land of extraordinary contrasts — towering snow-capped peaks, fertile green valleys, and ancient cities brimming with culture and history. Whether you dream of standing at Everest Base Camp, exploring the temples of Kathmandu, or rafting wild Himalayan rivers, Nepal has an adventure crafted just for you.</p>
+          <p>At <strong>NepalWander</strong>, we believe travel should be thoughtful, immersive, and authentic. We connect curious travellers with genuine Nepali experiences — led by local guides who know these mountains, trails, and stories intimately.</p>
+          <p>Start planning your journey today. The mountains are calling.</p>
+          <a href="destinations.html" class="btn" style="margin-top:10px;">View All Destinations</a>
+        </div>
+        <div>
+          <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=700&q=80" alt="Panoramic view of the Himalayas from a high ridge in Nepal" style="border-radius:10px; box-shadow: 0 8px 30px rgba(0,0,0,0.2);" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURED DESTINATIONS CARDS ===== -->
+  <section id="featured">
+    <div class="wrapper">
+      <h2 class="center">Top Destinations</h2>
+      <p style="text-align:center; color:#666; margin: -15px auto 10px;">Handpicked experiences for every kind of traveller</p>
+      <div class="card-grid">
+        <div class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80" alt="Everest Base Camp with colourful prayer flags and tents in the foreground" />
+          <div class="card-body">
+            <h3>Everest Base Camp</h3>
+            <p>The world's most iconic trek — through Sherpa villages, glaciers, and panoramic views at 5,364 m.</p>
+            <a href="destinations.html#everest">Learn More &rarr;</a>
+          </div>
+        </div>
+        <div class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=600&q=80" alt="Durbar Square in Kathmandu with pagoda-style temples at dusk" />
+          <div class="card-body">
+            <h3>Kathmandu Valley</h3>
+            <p>Seven UNESCO World Heritage Sites, vibrant bazaars, and the living goddess tradition of the Newars.</p>
+            <a href="destinations.html#kathmandu">Learn More &rarr;</a>
+          </div>
+        </div>
+        <div class="card">
+          <img class="card-img" src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80" alt="Annapurna mountain range reflected in Phewa Lake near Pokhara" />
+          <div class="card-body">
+            <h3>Pokhara &amp; Annapurna</h3>
+            <p>Nepal's adventure capital — paragliding, the Annapurna Circuit, and the tranquil shores of Phewa Lake.</p>
+            <a href="destinations.html#pokhara">Learn More &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section id="why">
+    <div class="wrapper">
+      <h2 class="center">Why Travel With Us</h2>
+      <div class="features-grid">
+        <div class="feature-box">
+          <div class="feature-icon">🏔️</div>
+          <h3>Expert Local Guides</h3>
+          <p>Our certified Nepali guides bring deep cultural knowledge, mountain expertise, and genuine warmth to every journey.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">🌿</div>
+          <h3>Responsible Tourism</h3>
+          <p>We partner with local communities and follow Leave No Trace principles to protect Nepal's fragile environment.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">⭐</div>
+          <h3>Tailor-Made Itineraries</h3>
+          <p>From solo trekkers to family groups — every trip is personalised to match your fitness level, interests, and schedule.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon">🛡️</div>
+          <h3>Safety First</h3>
+          <p>All guides carry first aid certification and satellite communication. Your safety is our non-negotiable priority.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials">
+    <div class="wrapper">
+      <h2 class="center">What Travellers Say</h2>
+      <div class="testimonial-grid">
+        <div class="testimonial">
+          <p>The Everest Base Camp trek with NepalWander was genuinely life-changing. Our guide Pema knew every story behind every peak. Absolutely unforgettable.</p>
+          <cite>— Sarah T., United Kingdom</cite>
+        </div>
+        <div class="testimonial">
+          <p>I was nervous about a solo trek but NepalWander made me feel completely safe and supported from day one. I'll be back for the Annapurna Circuit!</p>
+          <cite>— Kenji M., Japan</cite>
+        </div>
+        <div class="testimonial">
+          <p>The Kathmandu cultural tour was incredibly well organised. We visited places we'd never have found on our own and the food experiences were amazing.</p>
+          <cite>— Amara D., Australia</cite>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>NepalWander</h4>
+        <address>
+          Thamel, Kathmandu 44600<br />
+          Nepal<br />
+          <a href="tel:+97714701234" style="color:rgba(255,255,255,0.7);">+977 1 470 1234</a><br />
+          <a href="mailto:hello@nepalwander.com" style="color:#f5a623;">hello@nepalwander.com</a>
+        </address>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Explore More</h4>
+        <ul>
+          <li><a href="trekking.html">Trekking Packages</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Book a Trip</a></li>
+          <li><a href="mailto:hello@nepalwander.com">Email Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Cool Links</h4>
+        <p style="font-size:0.85rem; color:rgba(255,255,255,0.5); margin-bottom:10px;">Great travel resources we love:</p>
+        <ul>
+          <li><a href="https://www.nationalgeographic.com/travel" target="_blank" rel="noopener">National Geographic Travel &#8599;</a></li>
+          <li><a href="https://www.lonelyplanet.com/nepal" target="_blank" rel="noopener">Lonely Planet Nepal &#8599;</a></li>
+          <li><a href="https://en.wikipedia.org/wiki/Nepal" target="_blank" rel="noopener">Wikipedia: Nepal &#8599;</a></li>
+          <li><a href="https://www.tourismboard.org.np" target="_blank" rel="noopener">Nepal Tourism Board &#8599;</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <!-- Secondary text-only navigation -->
+      <nav class="secondary-nav" aria-label="Secondary Navigation">
+        <a href="index.html">Home</a><span>|</span>
+        <a href="destinations.html">Destinations</a><span>|</span>
+        <a href="gallery.html">Gallery</a><span>|</span>
+        <a href="trekking.html">Trekking</a><span>|</span>
+        <a href="about.html">About</a><span>|</span>
+        <a href="faq.html">FAQ</a><span>|</span>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p>&copy; 2026 NepalWander &mdash; Thamel, Kathmandu, Nepal. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

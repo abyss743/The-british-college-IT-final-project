@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | NepalWander</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">Nepal<span>Wander</span></a>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <h1>Get in Touch</h1>
+    <p>We'd love to help plan your next Nepal adventure</p>
+  </div>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <div class="wrapper">
+      <a href="index.html">Home</a>
+      <span>&rsaquo;</span>
+      <span>Contact</span>
+    </div>
+  </div>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact-main">
+    <div class="wrapper">
+      <span class="page-label">Contact</span>
+      <h2>Send Us a Message</h2>
+      <div class="contact-container">
+
+        <!-- CONTACT FORM (JavaScript validated) -->
+        <div>
+          <form class="contact-form" id="contactForm" novalidate>
+
+            <div class="form-group">
+              <label for="name">Full Name <span style="color:#e94560;">*</span></label>
+              <input type="text" id="name" name="name" placeholder="e.g. Priya Sharma" autocomplete="name" />
+              <span class="error-msg" id="nameError">Please enter your full name (at least 2 characters).</span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address <span style="color:#e94560;">*</span></label>
+              <input type="email" id="email" name="email" placeholder="e.g. priya@example.com" autocomplete="email" />
+              <span class="error-msg" id="emailError">Please enter a valid email address.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number <span style="color:#888; font-weight:400;">(optional)</span></label>
+              <input type="tel" id="phone" name="phone" placeholder="e.g. +977 98XXXXXXXX" autocomplete="tel" />
+              <span class="error-msg" id="phoneError">Please enter a valid phone number.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">I am interested in… <span style="color:#e94560;">*</span></label>
+              <select id="subject" name="subject">
+                <option value="">— Please select a topic —</option>
+                <option value="EBC">Everest Base Camp Trek</option>
+                <option value="Annapurna">Annapurna Circuit</option>
+                <option value="Kathmandu">Kathmandu Heritage Tour</option>
+                <option value="Chitwan">Chitwan Safari</option>
+                <option value="Pokhara">Pokhara Leisure</option>
+                <option value="Custom">Custom / Multi-Destination Trip</option>
+                <option value="Other">Other Enquiry</option>
+              </select>
+              <span class="error-msg" id="subjectError">Please select a topic.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Your Message <span style="color:#e94560;">*</span></label>
+              <textarea id="message" name="message" placeholder="Tell us about your travel dates, group size, experience level, or any questions you have…"></textarea>
+              <span class="error-msg" id="messageError">Please write a message (at least 10 characters).</span>
+            </div>
+
+            <button type="submit" class="btn-submit">Send Message &rarr;</button>
+
+          </form>
+
+          <div class="success-msg" id="successMsg">
+            ✅ Thank you! Your message has been sent. We'll get back to you within 24 hours.
+          </div>
+        </div>
+
+        <!-- CONTACT INFO PANEL -->
+        <div class="contact-info">
+          <h3>Our Contact Details</h3>
+          <p>We're based in Thamel, the heart of Kathmandu's travel district. Drop us a line, give us a call, or come visit us in person.</p>
+
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <strong>Address</strong><br />
+              <address style="font-style:normal; color:#555; line-height:1.8;">
+                NepalWander Travels<br />
+                Thamel Marg, Thamel<br />
+                Kathmandu 44600, Nepal
+              </address>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <div>
+              <strong>Phone</strong><br />
+              <a href="tel:+97714701234">+977 1 470 1234</a><br />
+              <a href="tel:+9779841000000">+977 984 1000 000</a> (mobile)
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">✉️</span>
+            <div>
+              <strong>Email</strong><br />
+              <a href="mailto:hello@nepalwander.com">hello@nepalwander.com</a><br />
+              <a href="mailto:bookings@nepalwander.com">bookings@nepalwander.com</a>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">🕐</span>
+            <div>
+              <strong>Office Hours</strong><br />
+              <span style="color:#555;">
+                Sunday – Friday: 9:00 AM – 6:00 PM NPT<br />
+                Saturday: 10:00 AM – 2:00 PM NPT<br />
+                Nepal Time is UTC+5:45
+              </span>
+            </div>
+          </div>
+
+          <div style="margin-top:25px;">
+            <h3>Quick Links</h3>
+            <p>Explore our most popular pages:</p>
+            <div class="external-links">
+              <a href="destinations.html" class="ext-link">Destinations</a>
+              <a href="gallery.html" class="ext-link">Gallery</a>
+              <a href="trekking.html" class="ext-link">Trekking Packages</a>
+              <a href="faq.html" class="ext-link">FAQ</a>
+            </div>
+          </div>
+
+          <div style="margin-top:25px;">
+            <h3>Useful External Links</h3>
+            <div class="external-links">
+              <a href="https://www.immigration.gov.np" target="_blank" rel="noopener" class="ext-link">Nepal Immigration &#8599;</a>
+              <a href="https://www.tourismboard.org.np" target="_blank" rel="noopener" class="ext-link">Nepal Tourism &#8599;</a>
+              <a href="https://www.lonelyplanet.com/nepal" target="_blank" rel="noopener" class="ext-link">Lonely Planet &#8599;</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>NepalWander</h4>
+        <address>
+          Thamel, Kathmandu 44600<br />
+          Nepal<br />
+          <a href="tel:+97714701234" style="color:rgba(255,255,255,0.7);">+977 1 470 1234</a><br />
+          <a href="mailto:hello@nepalwander.com" style="color:#f5a623;">hello@nepalwander.com</a>
+        </address>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Explore More</h4>
+        <ul>
+          <li><a href="trekking.html">Trekking Packages</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="mailto:bookings@nepalwander.com">Email Bookings</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>External Resources</h4>
+        <ul>
+          <li><a href="https://www.nationalgeographic.com/travel" target="_blank" rel="noopener">National Geographic &#8599;</a></li>
+          <li><a href="https://www.lonelyplanet.com/nepal" target="_blank" rel="noopener">Lonely Planet &#8599;</a></li>
+          <li><a href="https://www.tourismboard.org.np" target="_blank" rel="noopener">Nepal Tourism Board &#8599;</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <nav class="secondary-nav" aria-label="Secondary Navigation">
+        <a href="index.html">Home</a><span>|</span>
+        <a href="destinations.html">Destinations</a><span>|</span>
+        <a href="gallery.html">Gallery</a><span>|</span>
+        <a href="trekking.html">Trekking</a><span>|</span>
+        <a href="about.html">About</a><span>|</span>
+        <a href="faq.html">FAQ</a><span>|</span>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p>&copy; 2026 NepalWander &mdash; Thamel, Kathmandu, Nepal. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

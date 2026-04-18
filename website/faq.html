@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ | NepalWander</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .faq-item {
+      background: white;
+      border-radius: 8px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.07);
+      overflow: hidden;
+    }
+    .faq-question {
+      padding: 18px 22px;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #1a1a2e;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: white;
+      transition: background 0.3s;
+      border: none;
+      width: 100%;
+      text-align: left;
+      font-family: 'Source Sans Pro', sans-serif;
+    }
+    .faq-question:hover { background: #f4f4f8; }
+    .faq-question.open { color: #e94560; }
+    .faq-toggle {
+      font-size: 1.4rem;
+      font-weight: 300;
+      color: #e94560;
+      min-width: 24px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .faq-question.open .faq-toggle { transform: rotate(45deg); }
+    .faq-answer {
+      display: none;
+      padding: 0 22px 18px;
+      color: #555;
+      font-size: 0.97rem;
+      line-height: 1.75;
+      border-top: 1px solid #eee;
+    }
+    .faq-answer.open { display: block; }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="site-logo">Nepal<span>Wander</span></a>
+      <nav class="main-nav" aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PAGE HEADER -->
+  <div class="page-header">
+    <h1>Frequently Asked Questions</h1>
+    <p>Everything you need to know before your Nepal adventure</p>
+  </div>
+
+  <!-- BREADCRUMB -->
+  <div class="breadcrumb">
+    <div class="wrapper">
+      <a href="index.html">Home</a>
+      <span>&rsaquo;</span>
+      <span>FAQ</span>
+    </div>
+  </div>
+
+  <!-- LOCAL NAV -->
+  <nav class="local-nav" aria-label="FAQ Section Navigation">
+    <ul>
+      <li><a href="#visas" class="active">Visas &amp; Entry</a></li>
+      <li><a href="#trekking-faq">Trekking</a></li>
+      <li><a href="#booking-faq">Booking</a></li>
+      <li><a href="#safety-faq">Safety &amp; Health</a></li>
+    </ul>
+  </nav>
+
+  <!-- VISA FAQ -->
+  <section id="visas">
+    <div class="wrapper">
+      <span class="page-label">Visas &amp; Entry</span>
+      <h2>Visa &amp; Entry Requirements</h2>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Do I need a visa to visit Nepal? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          Most nationalities require a visa to enter Nepal. Tourist visas are available on arrival at Tribhuvan International Airport in Kathmandu and at major land border crossings. Visas cost $30 (15 days), $50 (30 days), or $125 (90 days). Citizens of India, China, and some SAARC nations have special arrangements — check the <a href="https://www.immigration.gov.np" target="_blank" rel="noopener">Nepal Immigration website</a> for your specific country.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What documents do I need for a Nepal visa? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          You will need: a valid passport with at least 6 months validity, one recent passport-sized photo, and the visa fee in USD or major currency. Visitors arriving by air can complete the visa application form online beforehand or fill it in on arrival. We recommend using the online pre-arrival system at the Nepal immigration portal to save time.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TREKKING FAQ -->
+  <section id="trekking-faq" style="background:#fff;">
+    <div class="wrapper">
+      <span class="page-label">Trekking</span>
+      <h2>Trekking Questions</h2>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          How fit do I need to be for the Everest Base Camp trek? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          EBC is a moderate-to-strenuous trek requiring good cardiovascular fitness. You should be able to walk 5–7 hours per day on uneven terrain. We recommend training for at least 3 months before departure — hiking, cycling, or stair climbing all help. No technical climbing skills are needed; EBC is a walking trail, not a mountaineering expedition.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What is the best season to trek in Nepal? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          Nepal has two main trekking seasons: <strong>Spring (March–May)</strong> and <strong>Autumn (September–November)</strong>. Both offer clear skies, moderate temperatures, and excellent mountain views. Autumn is generally the most popular and stable season. Winter (Dec–Feb) is possible at lower altitudes but passes can be snowed in. The monsoon (June–August) is not recommended for most treks due to heavy rain, leeches, and low visibility.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What permits do I need to trek in Nepal? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          All trekkers need a <strong>TIMS Card</strong> (Trekkers' Information Management System). Additional area permits are required depending on your destination — for example, a Sagarmatha National Park Permit for EBC or an ACAP Permit for the Annapurna region. NepalWander handles all permit arrangements as part of our package — you don't need to worry about queuing at permit offices.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- BOOKING FAQ -->
+  <section id="booking-faq">
+    <div class="wrapper">
+      <span class="page-label">Booking</span>
+      <h2>Booking &amp; Payments</h2>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          How do I book a trip with NepalWander? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          It's simple! Fill in our <a href="contact.html">Contact Form</a> with your preferred dates, group size, and chosen destination. One of our team will get back to you within 24 hours with a personalised itinerary and quote. A 30% deposit confirms your booking; the remainder is due 60 days before departure.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What is your cancellation policy? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          Cancellations made more than 60 days before departure receive a full refund minus a $100 admin fee. Between 30–60 days: 50% refund. Less than 30 days: no refund. We strongly recommend purchasing comprehensive travel insurance that includes trip cancellation coverage.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SAFETY FAQ -->
+  <section id="safety-faq" style="background:#fff;">
+    <div class="wrapper">
+      <span class="page-label">Safety &amp; Health</span>
+      <h2>Safety &amp; Health</h2>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          What about altitude sickness? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          Acute Mountain Sickness (AMS) can affect anyone above 2,500 m regardless of fitness. Our guides are trained in AMS recognition and management. All EBC itineraries include mandatory acclimatisation days and follow the golden rule: never ascend if you have symptoms. We carry pulse oximeters, supplemental oxygen, and Diamox (on prescription advice). In an emergency, helicopter evacuation is arranged immediately — this is why travel insurance with evacuation cover is essential.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Is Nepal safe for solo female travellers? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          Nepal is generally considered safe for solo female travellers and is one of Asia's most welcoming destinations. On guided NepalWander treks, you will always be with a certified guide. In cities, standard big-city precautions apply — be aware of your surroundings, keep valuables secure, and stick to well-lit areas at night. We are happy to pair solo travellers with suitable small groups on request.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          Do I need vaccinations for Nepal? <span class="faq-toggle">+</span>
+        </button>
+        <div class="faq-answer">
+          While no vaccinations are legally required to enter Nepal (unless arriving from a yellow fever-endemic country), several are strongly recommended by travel health professionals. These typically include Hepatitis A, Hepatitis B, Typhoid, Tetanus, and Rabies. Consult your doctor or a travel health clinic at least 6–8 weeks before departure.
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STILL HAVE QUESTIONS -->
+  <section>
+    <div class="wrapper" style="text-align:center;">
+      <h2 class="center">Still Have Questions?</h2>
+      <p style="margin: -10px auto 25px; text-align:center; color:#666;">Our team is happy to help with any enquiry, big or small.</p>
+      <a href="contact.html" class="btn">Contact Us</a>
+      <span style="display:inline-block; margin: 0 15px; color:#999;">or</span>
+      <a href="mailto:hello@nepalwander.com" class="btn" style="background:#0f3460;">Email Us Directly</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-col">
+        <h4>NepalWander</h4>
+        <address>
+          Thamel, Kathmandu 44600<br />
+          Nepal<br />
+          <a href="tel:+97714701234" style="color:rgba(255,255,255,0.7);">+977 1 470 1234</a><br />
+          <a href="mailto:hello@nepalwander.com" style="color:#f5a623;">hello@nepalwander.com</a>
+        </address>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="destinations.html">Destinations</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Explore More</h4>
+        <ul>
+          <li><a href="trekking.html">Trekking Packages</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="mailto:hello@nepalwander.com">Email Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>External Resources</h4>
+        <ul>
+          <li><a href="https://www.immigration.gov.np" target="_blank" rel="noopener">Nepal Immigration &#8599;</a></li>
+          <li><a href="https://www.lonelyplanet.com/nepal" target="_blank" rel="noopener">Lonely Planet &#8599;</a></li>
+          <li><a href="https://www.tourismboard.org.np" target="_blank" rel="noopener">Nepal Tourism Board &#8599;</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <nav class="secondary-nav" aria-label="Secondary Navigation">
+        <a href="index.html">Home</a><span>|</span>
+        <a href="destinations.html">Destinations</a><span>|</span>
+        <a href="gallery.html">Gallery</a><span>|</span>
+        <a href="trekking.html">Trekking</a><span>|</span>
+        <a href="about.html">About</a><span>|</span>
+        <a href="faq.html">FAQ</a><span>|</span>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <p>&copy; 2026 NepalWander &mdash; Thamel, Kathmandu, Nepal. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    function toggleFaq(btn) {
+      const answer = btn.nextElementSibling;
+      const isOpen = btn.classList.contains('open');
+      // Close all
+      document.querySelectorAll('.faq-question').forEach(q => {
+        q.classList.remove('open');
+        q.nextElementSibling.classList.remove('open');
+      });
+      // Open clicked if it was closed
+      if (!isOpen) {
+        btn.classList.add('open');
+        answer.classList.add('open');
+      }
+    }
+  </script>
+</body>
+</html>
